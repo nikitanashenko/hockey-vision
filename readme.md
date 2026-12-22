@@ -10,6 +10,14 @@ CS 180/280A final project (UC Berkeley, Fall 2026) by Ellis O'Dowd, Nikita Nashe
 
 *Top: a fixed LiveBarn fisheye camera, with each tracked player's jersey number. Bottom: the same players mapped onto the rink in meters, colored by team.*
 
+## My contributions
+
+This is my fork of our team project. I (Nikita Nashenko) worked on the **Map** stage:
+
+- Rink homographies (`src/rink/`)
+- Placing players on the 2D rink map
+- Tracking players on the 2D rink plane
+
 ## Pipeline
 
 | Stage | What it does | How |
